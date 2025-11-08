@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://perfum.pages.dev/sitemap.xml
